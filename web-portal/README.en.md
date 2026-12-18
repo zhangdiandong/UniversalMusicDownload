@@ -120,3 +120,7 @@ web-portal/
 ## Credits and limitations
 
 Search and audio URL resolution are provided by [musicdl](https://github.com/CharlesPikachu/musicdl). This project does not bypass login, membership, or provider access controls. Respect platform terms and applicable copyright law.
+
+## License
+
+Original code and documentation in this edition are licensed under the repository's [MIT License](../LICENSE), with copyright held by Kaybee. `musicdl`, other third-party dependencies, provider content, and trademarks are not covered by this project license; their own licenses, copyrights, and provider terms continue to apply. Review and retain applicable third-party notices before distributing dependencies or the EXE.

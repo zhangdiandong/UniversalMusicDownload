@@ -97,3 +97,7 @@ Soundtrack only consumes direct audio URLs resolved by musicdl during search. Th
 ## Credits
 
 Built on [CharlesPikachu/musicdl](https://github.com/CharlesPikachu/musicdl). All search and audio-resolution logic comes from musicdl; this project adds the streaming web UI, player, and download experience.
+
+## License
+
+Original code and documentation in this repository are licensed under the [MIT License](../LICENSE), with copyright held by Kaybee. `musicdl` and other third-party dependencies remain subject to their own licenses; provider content, trademarks, and services are not licensed by this project.

@@ -28,4 +28,8 @@ See the [web edition guide](web-portal/README.en.md) for running, downloading, d
 - Downloads, caches, virtual environments, and build outputs are local generated data and should not be committed. The root `.gitignore` excludes these paths.
 - The Windows app is packaged as a PyInstaller one-file executable. Publish binaries as GitHub Release assets rather than storing them in source history.
 
+## License
+
+Original code and documentation in this repository are licensed under the [MIT License](LICENSE), with copyright held by Kaybee. Third-party dependencies, provider-supplied content, and trademarks are not covered by this license and remain subject to their own licenses, copyrights, and provider terms. Review and retain applicable third-party notices when redistributing dependencies or packaged builds.
+
 > Respect music-platform terms and applicable copyright law. For learning and research only.

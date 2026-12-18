@@ -87,3 +87,7 @@ Soundtrack 只使用 musicdl 在搜索阶段解析出的直接音频 URL。本�
 ## 致谢
 
 基于 [CharlesPikachu/musicdl](https://github.com/CharlesPikachu/musicdl) 构建。所有搜索与音频解析逻辑均来自 musicdl；本项目在其之上提供了流式 Web 界面、播放器与下载体验。
+
+## 开源协议
+
+本仓库原创代码与文档采用 [MIT License](../LICENSE)，版权归 Kaybee 所有。`musicdl` 及其他第三方依赖仍遵循各自的许可证；音乐平台内容、商标及服务也不在本项目许可证授权范围内。
